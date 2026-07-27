@@ -31,13 +31,6 @@ android {
       keyAlias = "upload"
       keyPassword = System.getenv("KEY_PASSWORD")
     }
-    create("debugConfig") {
-    storeFile = file("${System.getProperty("user.home")}/.android/debug.keystore")
-    storePassword = "android"
-    keyAlias = "androiddebugkey"
-    keyPassword = "android"
-}
-  }
 
   buildTypes {
     release {
