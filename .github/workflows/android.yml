@@ -28,12 +28,8 @@ jobs:
       uses: gradle/actions/setup-gradle@v3
 
 
-    - name: Make gradlew executable
-      run: chmod +x gradlew
-
-
     - name: Build Debug APK
-      run: ./gradlew assembleDebug --stacktrace --no-daemon
+      run: gradle assembleDebug --stacktrace --no-daemon
 
 
     - name: Upload APK Artifact
