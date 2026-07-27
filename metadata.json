@@ -1,0 +1,6 @@
+{
+  "name": "Top V2Ray VPN",
+  "description": "High-speed V2Ray/Xray VLESS VPN client supporting TCP, WS, and gRPC protocols with real VpnService tunnel, ping testing, and server management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
